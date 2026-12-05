@@ -4,6 +4,22 @@
 
 DSH 的对话框默认只能显示文字和静态代码。这个插件往 Markdown 围栏渲染链里加一层：**只认 `html` 这个语言标记**，认出后把代码块画成沙箱 iframe，其余围栏一个字符都不动。
 
+## 安装
+
+一条命令，装完重启 DSH：
+
+```bash
+dsh plugin --profile desktop add github:FlyingPureGRoach/dsh-html-fence
+```
+
+`desktop` 换成你自己的 profile 名（`dsh web` 就用 `web`）。这个包预构建好了、没有构建步骤，装的时候不会跑任何脚本。
+
+也可以从 Release 下 tgz 装：
+
+```bash
+dsh plugin --profile desktop add https://github.com/FlyingPureGRoach/dsh-html-fence/releases/download/v1.1.0/dsh-html-fence-1.1.0.tgz
+```
+
 ## 装了之后长什么样
 
 以前你看到的是：
